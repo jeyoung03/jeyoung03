@@ -26,10 +26,19 @@
 
 ### 📂 Featured Projects
 
-* **[ER-LINK (캡스톤디자인)](저장소_주소_입력)**
-  * 응급 환자 수용 및 관제 플랫폼 (FastAPI, MongoDB, React, SSE)
-  * 실시간 알림(SSE), 공공 응급의료 API 연동, 다익스트라 기반 도로망 경로 탐색 구현
+### Notable Projects
 
-* **[자유시장 / UsedMarket](저장소_주소_입력)**
-  * 중고 거래 및 에스크로 결제 지원 웹 마켓플레이스 (Java, eGovFramework, MyBatis, Oracle 12c)
-  * 사용자·업체 간 거래 로직, KakaoPay API 연동, ERD 및 백엔드 아키텍처 설계
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Capstone-G-Team/er-capstone-project"><b>ER-LINK (캡스톤디자인)</b></a><br/>
+      응급 환자 수용 및 관제 플랫폼<br/>
+      <sub>• FastAPI, MongoDB, React, SSE<br/>• 실시간 알림 및 다익스트라 경로 탐색</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jeyoung03/자유시장_저장소이름"><b>자유시장 (UsedMarket)</b></a><br/>
+      에스크로 결제 지원 중고 거래 웹 마켓<br/>
+      <sub>• Java, eGovFramework, MyBatis, Oracle 12c<br/>• KakaoPay API 연동 및 백엔드 아키텍처 설계</sub>
+    </td>
+  </tr>
+</table>
