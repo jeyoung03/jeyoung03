@@ -23,12 +23,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
-
-### 📂 Featured Projects
-
-### Notable Projects
-
-### Notable Projects
+### Projects
 
 <table>
   <tr>
@@ -41,11 +36,19 @@
       </ul>
     </td>
     <td width="400" valign="top">
-      <h4><a href="https://github.com/jeyoung03/자유시장_저장소이름">자유시장 (UsedMarket)</a></h4>
+      <h4><a href="https://github.com/jeyoung03/UsedMarket">자유시장 (UsedMarket)</a></h4>
       <p>에스크로 결제 지원 중고 거래 웹 마켓</p>
       <ul>
         <li>Java, eGovFramework, MyBatis, Oracle 12c</li>
         <li>KakaoPay API 연동 및 백엔드 설계</li>
+      </ul>
+    </td>
+    <td width="400" valign="top">
+      <h4><a href="https://github.com/jeyoung03/Unity-RunningGame">런런플래너 (RunRun Planner)</a></h4>
+      <p>GPS 러닝 기록·펫 육성·TO-DO 통합 Android 앱</p>
+      <ul>
+        <li>Unity 6, C#, Android Location API, PlayerPrefs(JSON)</li>
+        <li>실시간 GPS 트래킹, RP 보상·알 부화 시스템 및 싱글톤 기반 설계</li>
       </ul>
     </td>
   </tr>
