@@ -28,17 +28,25 @@
 
 ### Notable Projects
 
+### Notable Projects
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Capstone-G-Team/er-capstone-project"><b>ER-LINK (캡스톤디자인)</b></a><br/>
-      응급 환자 수용 및 관제 플랫폼<br/>
-      <sub>• FastAPI, MongoDB, React, SSE<br/>• 실시간 알림 및 다익스트라 경로 탐색</sub>
+    <td width="400" valign="top">
+      <h4><a href="https://github.com/Capstone-G-Team/er-capstone-project">ER-LINK (캡스톤디자인)</a></h4>
+      <p>응급 환자 수용 및 관제 플랫폼</p>
+      <ul>
+        <li>FastAPI, MongoDB, React, SSE</li>
+        <li>실시간 알림 및 다익스트라 경로 탐색</li>
+      </ul>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jeyoung03/자유시장_저장소이름"><b>자유시장 (UsedMarket)</b></a><br/>
-      에스크로 결제 지원 중고 거래 웹 마켓<br/>
-      <sub>• Java, eGovFramework, MyBatis, Oracle 12c<br/>• KakaoPay API 연동 및 백엔드 아키텍처 설계</sub>
+    <td width="400" valign="top">
+      <h4><a href="https://github.com/jeyoung03/자유시장_저장소이름">자유시장 (UsedMarket)</a></h4>
+      <p>에스크로 결제 지원 중고 거래 웹 마켓</p>
+      <ul>
+        <li>Java, eGovFramework, MyBatis, Oracle 12c</li>
+        <li>KakaoPay API 연동 및 백엔드 설계</li>
+      </ul>
     </td>
   </tr>
 </table>
