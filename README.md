@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td width="400" valign="top">
-      <h4><a href="https://github.com/Capstone-G-Team/er-capstone-project">ER-LINK (캡스톤디자인)</a></h4>
+      <h4><a href="https://github.com/jeyoung03/ER-Link">ER-LINK (캡스톤디자인)</a></h4>
       <p>응급 환자 수용 및 관제 플랫폼</p>
       <ul>
         <li>FastAPI, MongoDB, React, SSE</li>
